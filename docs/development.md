@@ -39,8 +39,8 @@ Without the two secrets below, the deployment is skipped and the run stays green
 ### One-time setup
 
 1. Cloudflare: open **Workers & Pages** once and choose a `workers.dev` subdomain. Without it, the first deployment fails.
-2. Cloudflare: create an [API token](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) with the template **Edit Cloudflare Workers**, only for this account. Also copy the account ID.
-3. GitHub: under **Settings > Environments**, create `production` and allow deployments only from `main`.
+2. Cloudflare: create an [API token](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) with the template **Edit Cloudflare Workers**, only for this account. Add the account permissions **D1: Edit** and **Queues: Edit**, which the template lacks and the next steps of phase 1 need. Also copy the account ID.
+3. GitHub, as the owner of the repository: under **Settings > Environments**, create `production` and allow deployments only from `main`.
 4. GitHub: add the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` to this environment.
 5. GitHub: under **Actions > CI**, choose **Run workflow** on `main`.
 
