@@ -1,0 +1,15 @@
+node_modules
+dist
+.wrangler
+coverage
+*.tsbuildinfo
+*.log
+
+# Local secrets
+.dev.vars*
+.env*
+
+# Editors and systems
+.DS_Store
+.idea
+.vscode

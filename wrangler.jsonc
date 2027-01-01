@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lingo-diary",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "not_found_handling": "single-page-application",
+    // Everything else is a static file, or index.html if there is no such file.
+    "run_worker_first": ["/api/*"],
+  },
+  "workers_dev": true,
+  "observability": { "enabled": true },
+}
